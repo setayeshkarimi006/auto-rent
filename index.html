@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="./node_modules/tailwind/dist/tailwind.js">
+    <title>Auto Rent</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">آتورِنت</div>
+
+        <nav class="nav">
+            <a href="#">خانه</a>
+            <a href="#">خودروها</a>
+            <a href="#">سرویس‌ها</a>
+            <a href="#">تماس با ما</a>
+        </nav>
+        <button class="login-btn ">ورود</button>
+    </header>
+    <section class="hero">
+        <img src="./car_files/car9.png" class="hero-car " alt="car">
+        <div class="hero-text my-2">
+            <h1>اجاره خودرو</h1>
+            <p>بهترین قیمت </p>
+        </div>
+    </section>
+</body>
+</html>
+<section class="cars-section">
+    <div class="car-card">
+        <img src="./car_files/carr.png" class="car-image" alt="Benz">
+        <div class="car-info">
+            <h3>بنز S500</h3>
+            <div class="rating">
+                ⭐⭐⭐⭐⭐
+            </div>
+            <ul class="car-details">
+                <li>سال تولید: 2023</li>
+                <li>کارکرد: صفر کیلومتر</li>
+                <li>نوع سوخت: بنزین</li>
+            </ul>
+            <div class="price">
+                <span>5,800,000 تومان</span>
+                <small>در روز</small>
+            </div>
+            <button class="rent-btn">اجاره کنید</button>
+        </div>
+    </div>
+</section>
+<section class="filter-section">
+    <div class="filter-box">
+        <div class="filter-row">
+            <label>تاریخ شروع</label>
+            <input type="date">
+        </div>
+        <div class="filter-row">
+            <label>تاریخ پایان</label>
+            <input type="date">
+        </div>
+        <div class="filter-row">
+            <label>نوع خودرو</label>
+            <select>
+                <option>سدان</option>
+                <option>SUV</option>
+                <option>کوپه</option>
+                <option>کراس‌اوور</option>
+            </select>
+        </div>
+        <div class="filter-row">
+            <label>مدل</label>
+            <select>
+                <option>2024</option>
+                <option>2023</option>
+                <option>2022</option>
+            </select>
+        </div>
+        <div class="filter-row">
+            <label>کلاس</label>
+            <select>
+                <option>اقتصادی</option>
+                <option>نیمه‌لوکس</option>
+                <option>لوکس</option>
+            </select>
+        </div>
+        <div class="filter-row">
+            <label>نوع گیربکس</label>
+            <select>
+                <option>اتومات</option>
+                <option>دنده‌ای</option>
+            </select>
+        </div>
+        <button class="filter-btn">اعمال فیلتر</button>
+    </div>
+</section>
+<section class="cars-list">
+    <div class="car-item">
+        <img src="./car_files/car7.webp" alt="car" class="car-img">
+        <h3 class="car-title">مرسدس AMG GT</h3>
+        <div class="car-meta">
+            <span>مدل 2023</span>
+            <span>اتومات</span>
+        </div>
+        <button class="reserve-btn">قیمت و رزرو</button>
+    </div>
+    <div class="car-item">
+        <img src="./car_files/car8.png" alt="car" class="car-img">
+        <h3 class="car-title">هیوندای توسان 2018</h3>
+        <div class="car-meta">
+            <span>مدل 2018</span>
+            <span>اتومات</span>
+        </div>
+        <button class="reserve-btn">قیمت و رزرو</button>
+    </div>
+    <div class="car-item">
+        <img src="./car_files/car11.png" alt="car" class="car-img">
+        <h3 class="car-title">بنز S500</h3>
+        <div class="car-meta">
+            <span>مدل 2021</span>
+            <span>لوکس</span>
+        </div>
+        <button class="reserve-btn">قیمت و رزرو</button>
+    </div>
+</section>
+<section class="how-section">
+    <h2 class="how-title">چطور در وب‌سایت <span>آتورِنت</span> خودرو رزرو کنیم؟</h2>
+    <div class="how-container">
+        <div class="how-steps right">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-text">
+                    <h3>خودرو موردنظرت را انتخاب کن</h3>
+                    <p>از بین خودروهای اقتصادی تا لوکس، خودروی دلخواهت را انتخاب کن.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-text">
+                    <h3>تاریخ تحویل و مقصد را تعیین کن</h3>
+                    <p>محل تحویل و تاریخ شروع و پایان رزرو را مشخص کن.</p>
+                </div>
+            </div>
+        </div>
+        <div class="car-center">
+            <img src="./car_files/car12.webp" alt="car" class="center-car-img">
+        </div>
+        <div class="how-steps left">
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-text">
+                    <h3>مدارک را بارگذاری کن</h3>
+                    <p>مدارک لازم (گواهینامه و کارت ملی) را برای تأیید بارگذاری کن.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-text">
+                    <h3>خودرو را دریافت کنید</h3>
+                    <p>در زمان مقرر خودرو را تحویل بگیر و از تجربه رانندگی لذت ببر.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<script src="./node_modules/tailwind/dist/tailwind.js"></script>
